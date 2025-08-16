@@ -1,0 +1,1 @@
+cat /storage/emulated/0/Android/data/com.ea.game.simcitymobile_row/files/ids
